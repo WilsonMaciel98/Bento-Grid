@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Bento grid</title>
+  <style>
+    @font-face {
+      font-family: 'DMsans';
+      src: url(assets/fonts/DMSans-Italic-VariableFont_opsz\,wght.ttf);
+    }
+    @font-face{
+      font-family: 'DMsans2';
+      src:url(assets/fonts/DMSans-VariableFont_opsz\,wght.ttf);
+    }
+
+    *{
+      margin:0;
+      padding: 0;
+      font-family: DMsans2;
+    }
+    .container,body{
+      background-color: aliceblue;
+    }
+
+    .container{
+      width: 75%;
+      margin: 60px auto;
+      display: grid;
+      grid-template-columns: 20% 20% 20% 20%;
+      grid-template-rows: 15% 15% 10% 15% 15% 10%;
+      grid-template-areas: 
+      "ad1 ad2 ad2 ad3"
+      "ad1 ad2 ad2 ad3"
+      "ad1 ad4 ad5 ad3"
+      "ad6 ad4 ad5 ad3"
+      "ad6 ad7 ad8 ad8"
+      "ad6 ad7 ad8 ad8"
+      ;
+      gap: 20px;
+      justify-content: center;
+    } 
+    section{
+      border-radius: 10px;
+    }
+    .ad-1{
+      grid-area: ad1;
+      background-color: beige;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;
+    }
+    .ad-1 img{
+      width: 70%;
+    }
+    .ad-1 h2{
+      line-height: 30px;
+      width: 75%;
+      font-size: 30px;
+    }
+    .ad-2{
+      grid-area: ad2;
+      background-color: rgb(130, 4, 255);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+      gap:10px;
+    }
+    .ad-2 img{
+      width: 40%;
+    }
+    .ad-2 h2{
+      color: white;
+      font-size: 50px;
+      width: 85%;
+      font-weight: 500;
+      text-align: center;
+    }
+    .ad-2 .grupo{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+
+    }
+    .ad-2 span{
+      color: rgb(227, 227, 227);
+    }
+    .ad-3{
+      grid-area: ad3;
+      background-color: rgb(215, 187, 255);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+      gap: 15px;
+      overflow: hidden;
+      position: relative;
+    }
+    .ad-3 img{
+      width: 175%;
+      position: relative;
+      left: 80px;
+    }
+    .ad-3 span{
+      width: 85%;
+    }
+    .ad-4{
+      grid-area: ad4;
+      background-color: #ffffff;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 10px;
+      position: relative;
+      padding: 20px;
+    }
+    .ad-4 h2{
+      width: 80%;
+      line-height: 25px;
+    }
+    .ad-4 img{
+      width: 150%;
+      position: relative;
+      left: 0px;
+    }
+
+    .ad-5{
+      grid-area: ad5;
+      background-color: rgb(255, 191, 71);
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .ad-5 img{
+      width: 100%;
+      position: relative;
+      top: 12px;
+    }
+    .ad-5 h2{
+      width: 150px;
+      line-height: 24px;
+    }
+    .ad-6{
+      grid-area: ad6;
+      background-color: rgb(255, 188, 63);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 35px;
+      padding: 20px;
+    }
+    .ad-6 h2{
+      width: 70%;
+      font-size: 25px;
+    }
+    .ad-6 img{
+      width: 100%;
+    }
+    .ad-7{
+      grid-area: ad7;
+      background-color: rgb(255, 255, 255);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .ad-7 h2{
+      font-size: 50px;
+    }
+    .ad-7 img{
+      margin-top: 20px;
+      width:70% ;
+    }
+
+    .ad-8{
+      grid-area: ad8;
+      background-color:rgb(130, 4, 255);
+      display: flex;
+      padding: 20px;
+      justify-content: center;
+      align-items: center;
+      gap:5px;
+    }
+    .ad-8 img{
+      width: 45%;
+    }
+    .ad-8 h2{
+      font-size: 30px;
+      color:white;
+      font-weight: 500;
+    }
+    .ad-2 h2 span.yellow{
+      color: rgb(255, 188, 63);
+    }
+    .italico{
+      font-family: DMsans;
+    }
+    .ad-2 h2 span.italico{
+      color: white;
+    }
+    .roxo{
+      color:rgb(130, 4, 255) ;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <section class="ad-1">
+    <h2>Create and schedule content <span class="italico roxo">quicker</span>.</h2>
+    <img src="assets/images/illustration-create-post.webp" alt="">
+  </section>
+  <section class="ad-2">
+    <h2>Social Media <span class="yellow">10x</span> <span class="italico">Faster</span> with AI</h2>
+    <div class="grupo">
+      <img src="assets/images/illustration-five-stars.webp" alt="">
+      <span>Over 4,000 5-star reviews</span>
+    </div>
+  </section>
+  <section class="ad-3">
+    <h2>Schedule to social media.</h2>
+    <img src="assets/images/illustration-schedule-posts.webp" alt="">
+    <span>Optimize post timings to publish content at the perfect time for your audience.</span>    
+  </section>
+  <section class="ad-4">
+    <img src="assets/images/illustration-multiple-platforms.webp" alt="">
+    <h2>Manage multiple accounts and platforms.</h2>
+  </section>
+  <section class="ad-5">
+    <h2>Maintain a consistent posting schedule.</h2>
+    <img src="assets/images/illustration-consistent-schedule.webp" alt="">
+  </section>
+  <section class="ad-6 ">
+    <h2>Write your content using AI.</h2>
+    <img src="assets/images/illustration-ai-content.webp" alt="">
+  </section>
+  <section class="ad-7">
+      <h2>>56%</h2> <span>faster audience growth</span>
+      <img src="assets/images/illustration-audience-growth.webp" alt="">
+  </section>
+  <section class="ad-8">
+    <img src="assets/images/illustration-grow-followers.webp" alt="">
+    <h2>Grow followers with non-stop content.</h2>
+  </section>
+</div>
+</body>
+</html>
